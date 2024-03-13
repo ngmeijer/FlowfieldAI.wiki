@@ -7,6 +7,7 @@ I was curious about how the AI pathfinding worked for that game, since it looked
 
 To increase performance even more, the level could be divided into an octree, depending on the location of enemies so that we don't waste resources on empty cells.
 
+<pre>
 Timeframe: January 2023 / May 2023
 Team size: 1
 Software: Unity
@@ -16,7 +17,7 @@ Features:
         - Flocking behaviour
         - Integration/cost field
         - Heat map (flowfield visualization)
-
+</pre>
 [Project demonstration](https://www.youtube.com/watch?v=6RQRLQWzzUk&t=5s)
 
 Here, you can see a flowfield without any calculations applied to it and AI agents placed on random cells.

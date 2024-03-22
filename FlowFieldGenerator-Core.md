@@ -32,6 +32,33 @@ With `GenerateGrid()`, a simple 2D grid is created, which consists of rows and c
     }
 ```
 
+With `CheckCellTraversability()`, it performs a collision check to see if any type of colliders intersect with the cell. This makes it easy to place walls or other types of obstacles wherever you want, to design a detailed level.
+
+```csharp
+    private int CheckCellTraversability(Vector2 position, Vector2 pOffsettedSize)
+    {
+        ContactFilter2D newFilter = new();
+        newFilter.NoFilter();
+
+        List<Collider2D> collisions = new();
+
+        int count = Physics2D.OverlapBox(position, pOffsettedSize, 0f, newFilter, collisions);
+        if (count != 0)
+        {
+            foreach (Collider2D foundCollider in collisions)
+            {
+                if (foundCollider.CompareTag("Cell"))
+                    continue;
+                if (foundCollider.CompareTag("Agent"))
+                    continue;
+                return UNTRAVERSABLE;
+            }
+        }
+        
+        return int.MaxValue;
+    }
+```
+
 Tries to get the cell from the dictionary of cells, in 8 directions, so diagonal as well.
 ```csharp
     private void GetNeighboursForCell(FlowVector pCell)

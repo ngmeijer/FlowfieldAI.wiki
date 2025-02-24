@@ -10,6 +10,9 @@ To increase performance even more, the level could be divided into an octree, de
 Flowfield Agent code:
 https://github.com/ngmeijer/FlowfieldAI/wiki/FlowAgent-Core
 
+Flowfield generator code:
+https://github.com/ngmeijer/FlowfieldAI/wiki/FlowFieldGenerator-Core
+
 
 
 <pre>

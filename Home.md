@@ -7,6 +7,11 @@ I was curious about how the AI pathfinding worked for that game, since it looked
 
 To increase performance even more, the level could be divided into an octree, depending on the location of enemies so that we don't waste resources on empty cells.
 
+Flowfield Agent code:
+https://github.com/ngmeijer/FlowfieldAI/wiki/FlowAgent-Core
+
+
+
 <pre>
 Timeframe: January 2023 / May 2023
 Team size: 1
